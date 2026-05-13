@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  mc-manager:
+    build: .
+    ports:
+      - "3000:3000"     
+      - "25565:25565"   
+    volumes:
+      - ./servers:/app/servers 
+    restart: unless-stopped
